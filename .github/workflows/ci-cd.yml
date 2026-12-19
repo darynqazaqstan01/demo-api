@@ -98,7 +98,7 @@ jobs:
       packages: read
     defaults:
       run:
-        shell: pwsh          # на машине с runner нужен PowerShell 7
+        shell: powershell          # на машине с runner нужен PowerShell 7
     env:
       API_IMAGE: ${{ needs.image.outputs.image }}
       API_TAG: ${{ needs.image.outputs.tag }}
